@@ -1,0 +1,19 @@
+name: calender
+on:
+  # Elke dag om middernacht bijwerken
+  schedule: [{cron: "0 0 * * *"}]
+  # Ook handmatig te starten
+  workflow_dispatch:
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: calender.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
