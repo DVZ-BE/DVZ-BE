@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td>
-            <img src="https://streak-stats.demolab.com?user=DVZ-BE&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&background=0,0E1117,130F40&hide_border=true" width="375" alt="DVZ-BE"/>
+            <img src="https://streak-stats.demolab.com?user=DVZ-BE&theme=dark&background=0,0E1117,130F40&hide_border=true&ring=7A7ADB&fire=2234AE&currStreakLabel=7A7ADB&sideLabels=7A7ADB&currStreakNum=D3D3D3&sideNums=D3D3D3&dates=D3D3D3&stroke=2234AE" width="375" alt="DVZ-BE"/>
         </td>
         <td>
             <img src="/metrics.svg" alt="Metrics" width="400">
